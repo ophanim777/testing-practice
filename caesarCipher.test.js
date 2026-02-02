@@ -1,4 +1,4 @@
-import caesarCipher from '../caesarCipher.js';
+import caesarCipher from './caesarCipher.js';
 
 test('shifts letters correctly', () => {
   expect(caesarCipher('abc', 1)).toBe('bcd');

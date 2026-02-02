@@ -1,4 +1,4 @@
-import analyzeArray from '../analyzeArray.js';
+import analyzeArray from './analyzeArray.js';
 
 test('analyzes an array of numbers', () => {
   expect(analyzeArray([1, 8, 3, 4, 2, 6])).toEqual({
